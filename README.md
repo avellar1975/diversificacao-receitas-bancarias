@@ -12,10 +12,8 @@ Documentar o processo de extração, tratamento e análise de dados contábeis d
 
 ## Estrutura do projeto
 
-- `01_extracao_ifdata.py`: obtenção dos dados.
-- `02_tratamento_dados.py`: limpeza, organização e integração das bases.
-- `03_calculo_indicadores.py`: construção dos indicadores econômicos.
-- `04_estatisticas_correlacoes.py`: estatísticas descritivas e matriz de correlação.
+- diretório com dados que são gerados.
+- diretório código: `Notebook_diversificacao.ipynb`: Jupyter Notebook com o código python.
 
 ## Fonte dos dados
 
